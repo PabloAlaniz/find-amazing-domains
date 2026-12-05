@@ -514,12 +514,22 @@
       "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
     },
     "dk": {
-      "status": "unavailable",
-      "whois": null,
+      "status": "whois",
+      "whois": {
+        "host": "whois.punktum.dk",
+        "not_found": "(?m)^No entries found for the selected source\\.",
+        "taken": null,
+        "query_format": "{fqdn}\r\n",
+        "min_interval": 2.0
+      },
       "rdap": null,
-      "reason": "the registry's lookup service did not answer automated checks when we last verified it (2026-10); availability can be checked at https://punktum.dk",
-      "verified": null,
-      "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
+      "reason": "",
+      "verified": {
+        "date": "2026-12-05",
+        "taken_probe": "punktum.dk",
+        "free_probe": "zqxv7kq3mplw.dk"
+      },
+      "source": "https://punktum.dk; live WHOIS whois.punktum.dk (rdap.punktum.dk answered 404 for every path)"
     },
     "dm": {
       "status": "unavailable",

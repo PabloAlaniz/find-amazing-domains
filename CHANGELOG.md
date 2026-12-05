@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- .dk (whois.punktum.dk) and .do (whois.nic.do) can be checked over WHOIS;
+  both were unavailable before.
 - `domainhack zones import|list|remove`: zone snapshots. Names in a registry's
   imported zone file are reported as taken without a query; names that are
   not in it are still checked live. Used for 7 days; `--no-zones` turns them

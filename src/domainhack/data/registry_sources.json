@@ -1771,9 +1771,9 @@
       "status": "unavailable",
       "whois": null,
       "rdap": null,
-      "reason": "the registry's lookup service did not answer automated checks when we last verified it (2026-10); availability can be checked at https://www.pt.pt",
+      "reason": "the registry's lookup service did not answer automated checks when we last verified it (2026-12); availability can be checked at https://www.pt.pt",
       "verified": null,
-      "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
+      "source": "IANA root zone database; probed 2026-10-07 and 2026-12-05: whois.dns.pt (listed by IANA) resolves but port 43 times out, rdap.dns.pt does not resolve, no RDAP service in the IANA bootstrap"
     },
     "py": {
       "status": "unavailable",

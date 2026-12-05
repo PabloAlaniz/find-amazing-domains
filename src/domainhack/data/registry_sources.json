@@ -540,12 +540,22 @@
       "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
     },
     "do": {
-      "status": "unavailable",
-      "whois": null,
+      "status": "whois",
+      "whois": {
+        "host": "whois.nic.do",
+        "not_found": "The queried object does not exist: No Object Found",
+        "taken": null,
+        "query_format": "{fqdn}\r\n",
+        "min_interval": 3.0
+      },
       "rdap": null,
-      "reason": "the registry's lookup service did not answer automated checks when we last verified it (2026-10); availability can be checked at https://nic.do",
-      "verified": null,
-      "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
+      "reason": "",
+      "verified": {
+        "date": "2026-12-05",
+        "taken_probe": "nic.do",
+        "free_probe": "zqxv7kq3mplw.do"
+      },
+      "source": "https://nic.do; live WHOIS whois.nic.do (no RDAP service in the IANA bootstrap; rdap.nic.do does not resolve)"
     },
     "dz": {
       "status": "whois",

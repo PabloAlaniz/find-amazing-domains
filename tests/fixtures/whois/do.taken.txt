@@ -1,0 +1,64 @@
+Domain Name: nic.do
+Updated Date: 2026-08-25T15:33:20Z
+Creation Date: 1995-08-29T04:00:00Z
+Registry Expiry Date: 2027-07-27T14:55:36Z
+Registrar Registration Expiration Date: 2027-07-27T14:55:36Z
+Registrar: SysAdmin
+Registrar Country: DO
+Domain Status: active https://icann.org/epp#active
+Registry Registrant ID: 127046-DO
+Registrant Name: PONTIFICIA UNIVERSIDAD CATOLICA MADRE Y MAESTRA
+Registrant Organization: PONTIFICIA UNIVERSIDAD CATOLICA MADRE Y MAESTRA
+Registrant Street: REDACTED FOR PRIVACY
+Registrant City: REDACTED FOR PRIVACY
+Registrant State/Province: REDACTED FOR PRIVACY
+Registrant Postal Code: REDACTED FOR PRIVACY
+Registrant Country: 
+Registrant Phone: REDACTED FOR PRIVACY
+Registrant Email: REDACTED FOR PRIVACY
+Registry Admin ID: 127046-DO
+Admin Name: PONTIFICIA UNIVERSIDAD CATOLICA MADRE Y MAESTRA
+Admin Organization: PONTIFICIA UNIVERSIDAD CATOLICA MADRE Y MAESTRA
+Admin Street: REDACTED FOR PRIVACY
+Admin City: REDACTED FOR PRIVACY
+Admin State/Province: REDACTED FOR PRIVACY
+Admin Postal Code: REDACTED FOR PRIVACY
+Admin Country: 
+Admin Phone: REDACTED FOR PRIVACY
+Admin Email: REDACTED FOR PRIVACY
+Registry Tech ID: 127046-DO
+Tech Name: PONTIFICIA UNIVERSIDAD CATOLICA MADRE Y MAESTRA
+Tech Organization: PONTIFICIA UNIVERSIDAD CATOLICA MADRE Y MAESTRA
+Tech Street: REDACTED FOR PRIVACY
+Tech City: REDACTED FOR PRIVACY
+Tech State/Province: REDACTED FOR PRIVACY
+Tech Postal Code: REDACTED FOR PRIVACY
+Tech Country: 
+Tech Phone: REDACTED FOR PRIVACY
+Tech Email: REDACTED FOR PRIVACY
+Registry Billing ID: 127046-DO
+Billing Name: PONTIFICIA UNIVERSIDAD CATOLICA MADRE Y MAESTRA
+Billing Organization: PONTIFICIA UNIVERSIDAD CATOLICA MADRE Y MAESTRA
+Billing Street: REDACTED FOR PRIVACY
+Billing City: REDACTED FOR PRIVACY
+Billing State/Province: REDACTED FOR PRIVACY
+Billing Postal Code: REDACTED FOR PRIVACY
+Billing Country: 
+Billing Phone: REDACTED FOR PRIVACY
+Billing Email: REDACTED FOR PRIVACY
+Name Server: phloem.uoregon.edu
+Name Server: ns2.nic.do
+Name Server: ns4.nic.do
+Name Server: a.lactld.org
+Name Server: ns1.nic.do
+Name Server: ns5.nic.do
+Name Server: ns.nic.do
+DNSSEC: unsigned
+URL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/
+>>> Last update of WHOIS database: 2026-12-05T13:46:10.804Z <<<
+
+For more information on domain status codes, please visit https://icann.org/epp
+
+TERMS OF USE: You are not authorized to access or query our WHOIS database through the use of electronic processes that are high-volume and automated.  This WHOIS database is provided by as a service to the internet community.
+
+The data is for information purposes only. We do not guarantee its accuracy. By submitting a WHOIS query, you agree to abide by the following terms of use: You agree that you may use this Data only for lawful purposes and that under no circumstances will you use this Data to: (1) allow, enable, or otherwise support the transmission of mass unsolicited, commercial advertising or solicitations via e-mail, telephone, or facsimile; or (2) enable high volume, automated, electronic processes that apply to NIC.DO. The compilation, repackaging, dissemination or other use of this Data is expressly prohibited.

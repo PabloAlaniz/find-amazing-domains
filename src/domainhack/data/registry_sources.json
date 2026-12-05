@@ -514,12 +514,22 @@
       "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
     },
     "dk": {
-      "status": "unavailable",
-      "whois": null,
+      "status": "whois",
+      "whois": {
+        "host": "whois.punktum.dk",
+        "not_found": "(?m)^No entries found for the selected source\\.",
+        "taken": null,
+        "query_format": "{fqdn}\r\n",
+        "min_interval": 2.0
+      },
       "rdap": null,
-      "reason": "the registry's lookup service did not answer automated checks when we last verified it (2026-10); availability can be checked at https://punktum.dk",
-      "verified": null,
-      "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
+      "reason": "",
+      "verified": {
+        "date": "2026-12-05",
+        "taken_probe": "punktum.dk",
+        "free_probe": "zqxv7kq3mplw.dk"
+      },
+      "source": "https://punktum.dk; live WHOIS whois.punktum.dk (rdap.punktum.dk answered 404 for every path)"
     },
     "dm": {
       "status": "unavailable",
@@ -530,12 +540,22 @@
       "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
     },
     "do": {
-      "status": "unavailable",
-      "whois": null,
+      "status": "whois",
+      "whois": {
+        "host": "whois.nic.do",
+        "not_found": "The queried object does not exist: No Object Found",
+        "taken": null,
+        "query_format": "{fqdn}\r\n",
+        "min_interval": 3.0
+      },
       "rdap": null,
-      "reason": "the registry's lookup service did not answer automated checks when we last verified it (2026-10); availability can be checked at https://nic.do",
-      "verified": null,
-      "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
+      "reason": "",
+      "verified": {
+        "date": "2026-12-05",
+        "taken_probe": "nic.do",
+        "free_probe": "zqxv7kq3mplw.do"
+      },
+      "source": "https://nic.do; live WHOIS whois.nic.do (no RDAP service in the IANA bootstrap; rdap.nic.do does not resolve)"
     },
     "dz": {
       "status": "whois",
@@ -1751,9 +1771,9 @@
       "status": "unavailable",
       "whois": null,
       "rdap": null,
-      "reason": "the registry's lookup service did not answer automated checks when we last verified it (2026-10); availability can be checked at https://www.pt.pt",
+      "reason": "the registry's lookup service did not answer automated checks when we last verified it (2026-12); availability can be checked at https://www.pt.pt",
       "verified": null,
-      "source": "IANA root zone database; probed 2026-10-07 (registered and random name)"
+      "source": "IANA root zone database; probed 2026-10-07 and 2026-12-05: whois.dns.pt (listed by IANA) resolves but port 43 times out, rdap.dns.pt does not resolve, no RDAP service in the IANA bootstrap"
     },
     "py": {
       "status": "unavailable",

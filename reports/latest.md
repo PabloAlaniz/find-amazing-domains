@@ -1,109 +1,30 @@
-# Domain hacks: week 50 of 2026
+# Domain hacks: week 51 of 2026
 
-Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Spanish words, across 172 TLDs, asked directly at the registries. **463 available**, 1,386 taken (6 of them in redemption or pending delete, so they may be free soon), 0 reported available but delegated in DNS, 74 errors.
+Checked on 2026-12-15: 1,923 domain hacks spelled by 5,086 common English and Spanish words, across 172 TLDs, asked directly at the registries. **456 available**, 1,380 taken (8 of them in redemption or pending delete, so they may be free soon), 0 reported available but delegated in DNS, 87 errors.
 
 "Available" means the registry reported no registration when asked. Premium and reserved names can still show as available, and a registrar may price them differently: confirm there before buying. Several country-code registries accept registrations only from local residents or companies; a TLD where almost every name shows as available is usually one of them.
 
-## Changes since 2026-12-01
+## Changes since 2026-12-08
 
-84 newly available, 0 registered by someone, 1 newly dropping.
+4 newly available, 0 registered by someone, 2 newly dropping.
 
-### Newly available (84)
-
-| Domain | Word |
-|---|---|
-| re.ad | read |
-| ro.ad | road |
-| pue.do | puedo |
-| afir.ma | afirma |
-| debi.do | debido |
-| deja.do | dejado |
-| enci.ma | encima |
-| habi.do | habido |
-| heal.th | health |
-| idio.ma | idioma |
-| leng.th | length |
-| mari.do | marido |
-| naci.do | nacido |
-| pasa.do | pasado |
-| podi.do | podido |
-| salu.do | saludo |
-| sien.do | siendo |
-| teni.do | tenido |
-| toma.do | tomado |
-| unid.ad | unidad |
-| usan.do | usando |
-| veni.do | venido |
-| vien.do | viendo |
-| acuer.do | acuerdo |
-| amist.ad | amistad |
-| dejan.do | dejando |
-| entid.ad | entidad |
-| estan.do | estando |
-| fuerz.as | fuerzas |
-| leyen.do | leyendo |
-| llega.do | llegado |
-| lleva.do | llevado |
-| pasan.do | pasando |
-| pensa.do | pensado |
-| queda.do | quedado |
-| segui.do | seguido |
-| segun.do | segundo |
-| toman.do | tomando |
-| trata.do | tratado |
-| buscan.do | buscando |
-| cambia.do | cambiado |
-| conoci.do | conocido |
-| decidi.do | decidido |
-| dedica.do | dedicado |
-| dicien.do | diciendo |
-| diputa.do | diputado |
-| dirigi.do | dirigido |
-| hacien.do | haciendo |
-| inclui.do | incluido |
-| llegan.do | llegando |
-| ocurri.do | ocurrido |
-| pareci.do | parecido |
-| pidien.do | pidiendo |
-| ponien.do | poniendo |
-| proble.ma | problema |
-| profun.do | profundo |
-| recibi.do | recibido |
-| tenien.do | teniendo |
-| tratan.do | tratando |
-| conteni.do | contenido |
-| entendi.do | entendido |
-| escucha.do | escuchado |
-| esperan.do | esperando |
-| localid.ad | localidad |
-| necesid.ad | necesidad |
-| perdien.do | perdiendo |
-| prepara.do | preparado |
-| publica.do | publicado |
-| realiza.do | realizado |
-| siguien.do | siguiendo |
-| utiliza.do | utilizado |
-| actualid.ad | actualidad |
-| complica.do | complicado |
-| consegui.do | conseguido |
-| converti.do | convertido |
-| enfermed.ad | enfermedad |
-| incluyen.do | incluyendo |
-| intentan.do | intentando |
-| presenta.do | presentado |
-| utilizan.do | utilizando |
-| considera.do | considerado |
-| estableci.do | establecido |
-| relaciona.do | relacionado |
-| consideran.do | considerando |
-
-### Newly dropping (1)
+### Newly available (4)
 
 | Domain | Word |
 |---|---|
-| sena.do | senado |
+| e.ye | eye |
+| o.ye | oye |
+| inclu.ye | incluye |
+| particul.ar | particular |
 
-## Available now (463)
+### Newly dropping (2)
+
+| Domain | Word |
+|---|---|
+| mit.ad | mitad |
+| iguald.ad | igualdad |
+
+## Available now (456)
 
 | Domain | Word |
 |---|---|
@@ -115,10 +36,12 @@ Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Sp
 | b.ag | bag |
 | d.ad | dad |
 | e.sa | esa |
+| e.ye | eye |
 | f.in | fin |
 | h.ad | had |
 | l.uz | luz |
 | m.ad | mad |
+| o.ye | oye |
 | p.re | pre |
 | s.ad | sad |
 | s.in | sin |
@@ -168,7 +91,6 @@ Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Sp
 | pu.re | pure |
 | ra.in | rain |
 | ra.re | rare |
-| re.ad | read |
 | ro.ad | road |
 | sa.ve | save |
 | si.ga | siga |
@@ -350,6 +272,7 @@ Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Sp
 | hubie.se | hubiese |
 | impli.ca | implica |
 | impro.ve | improve |
+| inclu.ye | incluye |
 | ingre.so | ingreso |
 | lengu.as | lenguas |
 | leyen.do | leyendo |
@@ -462,7 +385,6 @@ Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Sp
 | soldie.rs | soldiers |
 | sorpre.sa | sorpresa |
 | straig.ht | straight |
-| streng.th | strength |
 | supues.to | supuesto |
 | tenien.do | teniendo |
 | termin.ar | terminar |
@@ -493,10 +415,8 @@ Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Sp
 | felicid.ad | felicidad |
 | histori.as | historias |
 | humanid.ad | humanidad |
-| localid.ad | localidad |
 | materia.ls | materials |
 | necesar.io | necesario |
-| necesid.ad | necesidad |
 | necesit.as | necesitas |
 | officia.ls | officials |
 | organis.mo | organismo |
@@ -512,7 +432,6 @@ Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Sp
 | siguien.do | siguiendo |
 | utiliza.do | utilizado |
 | viviend.as | viviendas |
-| actualid.ad | actualidad |
 | aeropuer.to | aeropuerto |
 | attracti.ve | attractive |
 | castella.no | castellano |
@@ -523,10 +442,10 @@ Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Sp
 | consider.ar | considerar |
 | converti.do | convertido |
 | determin.ar | determinar |
-| enfermed.ad | enfermedad |
 | incluyen.do | incluyendo |
 | intentan.do | intentando |
 | nacimien.to | nacimiento |
+| particul.ar | particular |
 | porcenta.je | porcentaje |
 | presenta.do | presentado |
 | propuest.as | propuestas |
@@ -544,21 +463,17 @@ Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Sp
 | individua.ls | individuals |
 | intercamb.io | intercambio |
 | lanzamien.to | lanzamiento |
-| oportunid.ad | oportunidad |
 | pensamien.to | pensamiento |
 | periodist.as | periodistas |
-| posibilid.ad | posibilidad |
 | presupues.to | presupuesto |
 | relaciona.do | relacionado |
 | sentimien.to | sentimiento |
-| universid.ad | universidad |
 | ayuntamien.to | ayuntamiento |
 | conocimien.to | conocimiento |
 | conservati.ve | conservative |
 | consideran.do | considerando |
 | departamen.to | departamento |
 | experienci.as | experiencias |
-| personalid.ad | personalidad |
 | consecuenci.as | consecuencias |
 | entrenamien.to | entrenamiento |
 | procedimien.to | procedimiento |
@@ -569,19 +484,20 @@ Checked on 2026-12-08: 1,923 domain hacks spelled by 5,086 common English and Sp
 | funcionamien.to | funcionamiento |
 | reconocimien.to | reconocimiento |
 | representati.ve | representative |
-| responsabilid.ad | responsabilidad |
 
-## Dropping soon (6)
+## Dropping soon (8)
 
 Registered names in redemption period or pending delete. The holder can still restore a name in redemption; pending delete usually frees it within five days.
 
 | Domain | Word | Status | Expires |
 |---|---|---|---|
 | reform.as | reformas | pending delete | 2026-08-21 |
-| avi.so | aviso | redemption period | 2026-09-27 |
+| avi.so | aviso | pending delete | 2026-09-27 |
 | cas.as | casas | pending delete | 2026-10-01 |
 | ejercic.io | ejercicio | redemption period | 2026-10-06 |
 | documen.to | documento | pending delete, redemption period | 2026-10-17 |
+| mit.ad | mitad | pending delete, redemption period | 2026-10-28 |
+| iguald.ad | igualdad | pending delete, redemption period | 2026-10-28 |
 | sena.do | senado | pending delete | - |
 
 ## Available at the registry, but delegated in DNS (0)
@@ -595,10 +511,10 @@ None this week.
 | .as | 134 | 69 | 65 | 2 | 0 |
 | .do | 134 | 68 | 66 | 1 | 0 |
 | .ve | 49 | 46 | 3 | 0 | 0 |
-| .ad | 57 | 38 | 16 | 0 | 3 |
-| .ar | 120 | 35 | 85 | 0 | 0 |
+| .ar | 120 | 36 | 84 | 0 | 0 |
 | .to | 112 | 28 | 84 | 1 | 0 |
-| .th | 25 | 22 | 2 | 0 | 1 |
+| .ad | 57 | 28 | 16 | 2 | 13 |
+| .th | 25 | 21 | 2 | 0 | 2 |
 | .re | 74 | 19 | 55 | 0 | 0 |
 | .sa | 25 | 16 | 9 | 0 | 0 |
 | .ga | 15 | 12 | 3 | 0 | 0 |
@@ -617,6 +533,7 @@ None this week.
 | .la | 25 | 3 | 22 | 0 | 0 |
 | .ie | 9 | 3 | 6 | 0 | 0 |
 | .gn | 4 | 3 | 1 | 0 | 0 |
+| .ye | 3 | 3 | 0 | 0 | 0 |
 | .ly | 82 | 2 | 80 | 0 | 0 |
 | .ua | 3 | 2 | 1 | 0 | 0 |
 | .ky | 2 | 2 | 0 | 0 | 0 |
@@ -628,7 +545,7 @@ None this week.
 | .si | 2 | 1 | 1 | 0 | 0 |
 | .uz | 2 | 1 | 1 | 0 | 0 |
 | .ug | 1 | 1 | 0 | 0 | 0 |
-| .ng | 173 | 0 | 148 | 0 | 25 |
+| .ng | 173 | 0 | 143 | 0 | 30 |
 | .st | 43 | 0 | 43 | 0 | 0 |
 | .de | 41 | 0 | 41 | 0 | 0 |
 | .na | 41 | 0 | 0 | 0 | 41 |
@@ -656,7 +573,6 @@ None this week.
 | .gy | 3 | 0 | 3 | 0 | 0 |
 | .sk | 3 | 0 | 3 | 0 | 0 |
 | .sy | 3 | 0 | 3 | 0 | 0 |
-| .ye | 3 | 0 | 0 | 0 | 3 |
 | .ax | 2 | 0 | 2 | 0 | 0 |
 | .by | 2 | 0 | 2 | 0 | 0 |
 | .fo | 2 | 0 | 2 | 0 | 0 |
@@ -665,18 +581,17 @@ None this week.
 | .nc | 1 | 0 | 0 | 0 | 1 |
 | .tc | 1 | 0 | 1 | 0 | 0 |
 
-## Errors (74)
+## Errors (87)
 
 Lookups that did not complete (registry down, rate limit reached, circuit breaker open). They are retried next week.
 
 | TLD | Domains | Example |
 |---|---|---|
-| .ad | 3 | RDAP rate limited (429) |
+| .ad | 13 | RDAP rate limited (429) |
 | .na | 41 | Unexpected RDAP status 403 |
 | .nc | 1 | WHOIS query failed: timed out |
-| .ng | 25 | RDAP request failed: The read operation timed out |
-| .th | 1 | RDAP rate limited (429) |
-| .ye | 3 | RDAP request failed: _ssl.c:994: The handshake operation timed out |
+| .ng | 30 | RDAP request failed: The read operation timed out |
+| .th | 2 | RDAP rate limited (429) |
 
 ## How this report is made
 

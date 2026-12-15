@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-15",
+  "report": "2026-W51.md",
+  "checked": 1923,
+  "available": 456,
+  "dropping": 8,
+  "compared_with": "2026-12-08",
+  "new_available": 4,
+  "registered": 0,
+  "new_available_names": [
+   "e.ye",
+   "o.ye",
+   "inclu.ye",
+   "particul.ar"
+  ],
+  "dropping_names": [
+   "avi.so",
+   "cas.as",
+   "sena.do",
+   "mit.ad",
+   "iguald.ad",
+   "reform.as",
+   "ejercic.io",
+   "documen.to"
+  ]
+ },
+ {
   "date": "2026-12-08",
   "report": "2026-W50.md",
   "checked": 1923,

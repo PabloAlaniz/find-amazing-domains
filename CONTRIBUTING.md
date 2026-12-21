@@ -19,8 +19,10 @@ pre-commit run --all-files  # ruff, ruff-format, mypy --strict: exactly what CI 
 pytest -m integration       # live registry tests (network, slow, optional)
 ```
 
-CI runs the unit tests on Python 3.10 to 3.14 with a 95% coverage floor, so new
-code needs tests. Keep `mypy --strict` clean; `Any` and `# type: ignore` need a
+CI runs pre-commit, the unit tests on Python 3.10 to 3.14 with a 95% coverage
+floor, and a smoke test of the built wheel in a fresh venv, so new code needs
+tests. The ruff and mypy revs in `.pre-commit-config.yaml` are the source of
+truth; the `dev` extra pins matching ranges, so update both together. Keep `mypy --strict` clean; `Any` and `# type: ignore` need a
 comment saying why.
 
 ## Adding or fixing a TLD
@@ -72,7 +74,8 @@ python tools/refresh_prices.py
 implementations (RDAP, WHOIS, SQLite cache, writers) and `cli/` wires them
 together. A new registrar, cache or output format is a new adapter that
 implements one interface; existing code should not need to change. See
-"Architecture" in the README.
+[Architecture](https://pabloalaniz.github.io/find-amazing-domains/architecture/)
+in the documentation.
 
 ## Reporting bugs and asking questions
 

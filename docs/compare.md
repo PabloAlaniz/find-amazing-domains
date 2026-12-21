@@ -40,4 +40,4 @@ be fixed.
   of probing each one (see [Supported TLDs](tlds.md)) and says *why* a TLD cannot be checked.
 - **Politeness.** Registries are shared infrastructure. domainhack keeps one request in
   flight per host, backs off on 429/503, honours `Retry-After`, adds jitter and trips a
-  circuit breaker when a host stops answering (see "Being a good citizen" in [Usage](usage.md)).
+  circuit breaker when a host stops answering (see [Rate limits and etiquette](etiquette.md)).

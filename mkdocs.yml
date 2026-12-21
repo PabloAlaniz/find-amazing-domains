@@ -8,14 +8,26 @@ copyright: MIT License
 
 nav:
   - Overview: index.md
-  - Usage: usage.md
-  - Supported TLDs: tlds.md
-  - Browse available hacks: browse.md
-  - Use it from an AI agent (MCP): mcp.md
-  - How it compares: compare.md
-  - Architecture: architecture.md
-  - Contributing: contributing.md
-  - Changelog: changelog.md
+  - Guides:
+      - Find a domain for a name: name.md
+      - Search word lists and patterns: search.md
+      - Watch names: watch.md
+      - Use it from an AI agent (MCP): mcp.md
+      - Browse available hacks: browse.md
+  - Reference:
+      - Supported TLDs: tlds.md
+      - How checks work: checking.md
+      - Output and exit codes: output.md
+      - Configuration file: configuration.md
+      - Rate limits and etiquette: etiquette.md
+  - Project:
+      - How it compares: compare.md
+      - Architecture: architecture.md
+      - Contributing: contributing.md
+      - Changelog: changelog.md
+
+not_in_nav: |
+  /usage.md
 
 theme:
   name: material
@@ -38,6 +50,8 @@ theme:
     - navigation.instant
     - navigation.tracking
     - navigation.top
+    - navigation.sections
+    - navigation.footer
     - toc.follow
     - content.code.copy
     - content.action.edit

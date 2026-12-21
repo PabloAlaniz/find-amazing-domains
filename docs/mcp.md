@@ -61,7 +61,7 @@ To send a contact address with RDAP requests, as the CLI's `--contact` does, add
 `"args": ["--from", "domainhack[mcp]", "domainhack-mcp", "--contact", "you@example.com"]`
 or set `DOMAINHACK_CONTACT` in the server's `env`.
 
-The server also reads the CLI's [configuration file](usage.md#configuration-file): its `[run]`
+The server also reads the CLI's [configuration file](configuration.md): its `[run]`
 values, your own `[presets]`, and the `[name]` defaults (`tlds` becomes the default of the
 `tlds` argument; `prefixes` and `suffixes` apply when a call names neither and does not set
 `variants`). Pass `--config FILE` to name a file or `--no-config` to ignore them. Since a
@@ -86,7 +86,7 @@ a registrar before buying.
 
 ## Being a good citizen, still
 
-Everything in [Usage](usage.md#being-a-good-citizen) applies: one request in flight per
+Everything in [Rate limits and etiquette](etiquette.md) applies: one request in flight per
 registry host, adaptive backoff, `Retry-After` honoured, a circuit breaker per host and an
 identifying `User-Agent`. An agent asking for a name under the `startup` preset makes a few
 dozen queries spread over eight registries; `all-supported` asks every registry the tool knows

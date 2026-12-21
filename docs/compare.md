@@ -19,7 +19,7 @@ be fixed.
 | Taken-name details (expiry, registrar, parking, dropping) | yes | not documented | `_for-sale` TXT record | not documented | registrar, dates and status codes (`--info`) | registrar (`--info`) |
 | Second-level suffixes (`com.ar`, `co.uk`) and IDN | yes | not documented | not documented | not documented | not documented | `com.br` and its siblings; IDN not documented |
 | Country-code TLDs you can check | 170 of 248, each verified live | "every TLD", list not published | not published | about 900 TLDs | "1,200+ TLDs", list not published | 1,437 TLDs (1,199 with RDAP), listed by `domh tlds` |
-| Runs as | CLI and MCP server, Python 3.10+ | CLI, Rust | CLI, Go | website | CLI, Rust library, MCP server | CLI and TUI, MCP server, Go |
+| Runs as | CLI and MCP server, Python 3.13+ | CLI, Rust | CLI, Go | website | CLI, Rust library, MCP server | CLI and TUI, MCP server, Go |
 | License | MIT | MIT | Apache-2.0 | proprietary | MIT or Apache-2.0 | MIT |
 
 "Not documented" means the project's README or site did not say so when it was last read (domaingrep, tldx and DomainHacks.info in October 2026; domain-check and domh in November 2026); corrections are welcome in an issue.

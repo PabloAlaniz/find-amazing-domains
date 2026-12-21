@@ -29,16 +29,11 @@ never silently does nothing. Relative paths are relative to the file.
 from __future__ import annotations
 
 import os
-import sys
+import tomllib
 from collections.abc import Callable, Mapping
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
-
-if sys.version_info >= (3, 11):
-    import tomllib
-else:  # pragma: no cover - exercised on Python 3.10 only
-    import tomli as tomllib
 
 from domainhack.adapters.brand_data import parse_presets
 from domainhack.usecases.brand_candidates import MAX_AFFIXES, Presets

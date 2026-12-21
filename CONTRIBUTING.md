@@ -19,7 +19,7 @@ pre-commit run --all-files  # ruff, ruff-format, mypy --strict: exactly what CI 
 pytest -m integration       # live registry tests (network, slow, optional)
 ```
 
-CI runs pre-commit, the unit tests on Python 3.10 to 3.14 with a 95% coverage
+CI runs pre-commit, the unit tests on Python 3.13 to 3.15 with a 95% coverage
 floor, and a smoke test of the built wheel in a fresh venv, so new code needs
 tests. The ruff and mypy revs in `.pre-commit-config.yaml` are the source of
 truth; the `dev` extra pins matching ranges, so update both together. Keep `mypy --strict` clean; `Any` and `# type: ignore` need a

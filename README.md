@@ -23,7 +23,7 @@ uvx domainhack name myname                # run without installing
 brew install pabloalaniz/tap/domainhack   # Homebrew (macOS, Linux)
 ```
 
-Python 3.10 or newer. No API keys, no accounts, no captchas: domainhack talks to the registries directly.
+Python 3.13 or newer. No API keys, no accounts, no captchas: domainhack talks to the registries directly.
 
 ## Quick start
 

@@ -76,6 +76,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   renders it from `check --format json` output.
 
 ### Changed
+- Python 3.13 or newer is required (it was 3.10). CI tests 3.13, 3.14 and
+  3.15, and, without blocking, the 3.16 pre-release and the free-threaded
+  3.14 build.
 - An RDAP 403 now counts as a failure for the per-host circuit breaker
   (still without a retry or a slow-down), so a registry that refuses every
   request is skipped like one that does not answer, instead of being queried
@@ -90,6 +93,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   request; after 3 failed trials in a row the host is skipped for the rest of
   the run; and a check is no longer retried once its host is slowed down to
   an interval of at least `--timeout`.
+
+### Removed
+- Support for Python 3.10, 3.11 and 3.12. 3.10 is past end of life;
+  on 3.11 or 3.12, domainhack 0.2.x keeps working.
 
 ## [0.2.0] - 2026-10-31
 

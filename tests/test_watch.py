@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -29,8 +29,8 @@ from domainhack.usecases.watch import (
 )
 from tests.fakes import Answer, FakeCatalog, ScriptedRegistrar
 
-EXPIRES = datetime(2026, 11, 12, 8, 0, tzinfo=timezone.utc)
-RENEWED = datetime(2027, 11, 12, 8, 0, tzinfo=timezone.utc)
+EXPIRES = datetime(2026, 11, 12, 8, 0, tzinfo=UTC)
+RENEWED = datetime(2027, 11, 12, 8, 0, tzinfo=UTC)
 TAKEN_ANSWER = Answer(expires_at=EXPIRES)
 DROPPING_ANSWER = Answer(statuses=("pending delete",), expires_at=EXPIRES)
 
@@ -277,7 +277,7 @@ class TestAddRemoveList:
         watch("run")
         capsys.readouterr()
         assert watch("list") == EXIT_OK
-        today = datetime.now(timezone.utc).date().isoformat()
+        today = datetime.now(UTC).date().isoformat()
         assert capsys.readouterr().out.splitlines() == [
             f"pla.to  taken, expires 2026-11-12  (checked {today})",
             f"gus.to  available  (checked {today})",

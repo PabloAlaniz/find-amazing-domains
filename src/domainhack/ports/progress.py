@@ -1,4 +1,5 @@
 from abc import ABC, abstractmethod
+from typing import override
 
 from domainhack.domain.entities import DomainCheckResult
 
@@ -22,11 +23,14 @@ class ProgressReporter(ABC):
 class NullProgressReporter(ProgressReporter):
     """Null object: reports nothing. Default when no progress output is wanted."""
 
+    @override
     def start(self, total: int | None) -> None:
         pass
 
+    @override
     def advance(self, result: DomainCheckResult) -> None:
         pass
 
+    @override
     def close(self) -> None:
         pass

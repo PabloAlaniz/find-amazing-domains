@@ -8,7 +8,7 @@ import csv
 import io
 import json
 import sqlite3
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -47,8 +47,8 @@ from tests.fakes import Answer, FakeClock, FakeRandom, ScriptedRegistrar, fake_t
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures" / "rdap"
 NOW = 1_800_000_000.0  # 2027-01-15T08:00:00Z
-REGISTERED = datetime(2015, 11, 12, 19, 56, 14, tzinfo=timezone.utc)
-EXPIRES = datetime(2026, 11, 12, 19, 56, 14, tzinfo=timezone.utc)
+REGISTERED = datetime(2015, 11, 12, 19, 56, 14, tzinfo=UTC)
+EXPIRES = datetime(2026, 11, 12, 19, 56, 14, tzinfo=UTC)
 DOMAINRECOVER = ("ns1.domainrecover.com", "ns2.domainrecover.com")
 
 
@@ -96,7 +96,7 @@ class TestRdapFixtures:
 
     def test_google_io_identity_digital(self) -> None:
         result = _rdap_check(_fixture("identity_digital_google_io.json"), hack("google", "io"))
-        assert result.registered_at == datetime(2002, 10, 1, 1, tzinfo=timezone.utc)
+        assert result.registered_at == datetime(2002, 10, 1, 1, tzinfo=UTC)
         # The registrant (empty fn) is skipped; the registrar entity wins.
         assert result.registrar == "MarkMonitor Inc."
         assert result.nameservers == (

@@ -1,5 +1,6 @@
 from collections.abc import Iterator
 from pathlib import Path
+from typing import override
 
 from domainhack.ports.word_source import WordSource
 
@@ -34,6 +35,7 @@ class FileWordSource(WordSource):
         reason = exc.strerror or str(exc)
         return WordListError(f"cannot read word list '{self._file_path}': {reason}")
 
+    @override
     def words(self) -> Iterator[str]:
         try:
             with open(self._file_path, encoding=self._encoding) as f:

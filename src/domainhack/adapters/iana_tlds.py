@@ -22,6 +22,7 @@ from __future__ import annotations
 import json
 from collections.abc import Iterable
 from importlib import resources
+from typing import override
 
 from domainhack.ports.known_tlds import KnownTlds
 
@@ -94,9 +95,11 @@ class IanaTldList(KnownTlds):
         """The curated second-level suffixes, in file order."""
         return self._second_level
 
+    @override
     def is_known(self, suffix: str) -> bool:
         return _normalize(suffix) in self._all
 
+    @override
     def suffixes_of(self, name: str) -> list[str]:
         word = name.strip().lower()
         found: list[str] = []

@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from abc import ABC, abstractmethod
-from typing import Any
+from typing import Any, Self
 
 from domainhack.domain.entities import DomainCheckResult, DomainHack
 
@@ -15,7 +15,7 @@ class RegistrarClient(ABC):
     def close(self) -> None:  # noqa: B027
         """Release resources. Override if needed."""
 
-    def __enter__(self) -> RegistrarClient:
+    def __enter__(self) -> Self:
         return self
 
     def __exit__(

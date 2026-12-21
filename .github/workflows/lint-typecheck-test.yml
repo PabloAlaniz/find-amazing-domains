@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.14"
           cache: pip
           cache-dependency-path: pyproject.toml
       - uses: actions/cache@v6
@@ -41,7 +41,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.13", "3.14", "3.15"]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -53,12 +53,39 @@ jobs:
       # Unit tests only (addopts deselects `integration`); enforce the coverage floor.
       - run: pytest --cov-fail-under=95 --cov-report=xml
       - name: Upload coverage to Codecov
-        if: matrix.python-version == '3.12'
+        if: matrix.python-version == '3.14'
         uses: codecov/codecov-action@v7
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: coverage.xml
           fail_ci_if_error: false
+
+  test-preview:
+    # Early warning, never blocks a merge: the next CPython while it is still a
+    # pre-release, and the free-threaded build (the code runs lookups on
+    # threads, so this catches anything that relied on the GIL).
+    name: test preview (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.16", "3.14t"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          allow-prereleases: true
+      # Not the `dev` extra: on a pre-release, `mcp` pulls in cryptography/cffi,
+      # which may not build yet. Without it the tests that import `mcp` can't run.
+      - run: pip install -e . pytest pytest-cov "coverage>=7.10"
+      - run: >-
+          pytest
+          --ignore=tests/test_mcp_server.py
+          --ignore=tests/test_handles.py
+          --ignore=tests/test_candidate_generation.py
 
   build:
     name: build + wheel smoke test
@@ -68,7 +95,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.14"
           cache: pip
           cache-dependency-path: pyproject.toml
       - run: pip install build

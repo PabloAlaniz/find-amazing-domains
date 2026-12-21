@@ -9,7 +9,7 @@ from collections.abc import Callable, Mapping
 from dataclasses import dataclass
 from datetime import datetime
 from enum import Enum
-from typing import Protocol
+from typing import Protocol, override
 
 from domainhack.adapters._circuit import Admission, HostCircuitBreaker
 from domainhack.adapters._registration import (
@@ -256,6 +256,7 @@ class WhoisRegistrarClient(RegistrarClient):
         key = tld.lower()
         return self._servers.get(key) or self._servers.get(key.rsplit(".", 1)[-1])
 
+    @override
     def check_availability(self, domain: DomainHack) -> DomainCheckResult:
         server = self.server_for(domain.tld.suffix)
         if server is None:

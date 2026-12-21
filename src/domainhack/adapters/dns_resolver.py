@@ -21,7 +21,7 @@ from __future__ import annotations
 
 import threading
 from collections.abc import Callable, Iterable
-from typing import Any, Protocol
+from typing import Any, Protocol, override
 
 import dns.exception
 import dns.resolver
@@ -76,6 +76,7 @@ class DnsPythonLookup(DnsLookup):
             self._local.resolver = resolver
         return resolver
 
+    @override
     def lookup(self, fqdn: str) -> DnsEvidence:
         name = fqdn.strip().rstrip(".").lower() + "."
         try:

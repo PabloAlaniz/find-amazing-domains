@@ -1,7 +1,7 @@
 """The ``name`` report: sections, ranking, advice and the three renderers."""
 
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import pytest
 
@@ -22,7 +22,7 @@ from domainhack.usecases.brand_report import (
 )
 from tests.fakes import hack
 
-UTC = timezone.utc
+UTC = UTC
 TLDS = (TLD("com"), TLD("app"), TLD("io"), TLD("dev"), TLD("xyz"), TLD("so"), TLD("mx"))
 
 

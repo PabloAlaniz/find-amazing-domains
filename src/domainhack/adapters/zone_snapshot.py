@@ -25,7 +25,7 @@ from collections.abc import Iterable, Iterator
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
-from typing import IO
+from typing import IO, Self
 
 from domainhack.domain.entities import TLD
 
@@ -164,7 +164,7 @@ class ZoneSnapshot:
             self._map = None
         self._file.close()
 
-    def __enter__(self) -> ZoneSnapshot:
+    def __enter__(self) -> Self:
         return self
 
     def __exit__(self, *_exc: object) -> None:

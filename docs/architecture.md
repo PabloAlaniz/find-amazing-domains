@@ -1,7 +1,8 @@
 # Architecture
 
-
-Built with **Clean Architecture** and **SOLID principles**:
+domainhack follows **Clean Architecture**: the rules about domains and hacks know nothing
+about HTTP, files or the terminal, and everything that talks to the outside world sits
+behind an interface.
 
 ```
 domain/       Pure entities: TLD, DomainHack, Availability
@@ -17,36 +18,45 @@ adapters/     Implementations: FileWordSource, RDAP/WHOIS registrars,
 cli/          Composition root: argparse + dependency injection
 ```
 
-Adding support for a new TLD registrar or output format requires implementing a single interface -- zero changes to existing code.
+A new registrar, cache or output format is a new adapter that implements one interface;
+existing code does not change. A new registry source is registered in
+`adapters/registrar_catalog.py`, and most new TLDs need no code at all: see "Adding or fixing
+a TLD" in the [contributing guide](contributing.md).
 
-## Why .to?
+## Bundled data
 
-`.to` is the country code top-level domain (ccTLD) for Tonga. It's popular for domain hacks because many Spanish words end in "-to" (a common suffix in verb conjugations and nouns). English has plenty too: veto, photo, gusto, motto.
+Registries missing from the IANA RDAP bootstrap live in `data/registry_sources.json`: RDAP
+endpoints, WHOIS servers with their "not found" patterns and pacing, and the TLDs that cannot
+be checked, with the reason and a link to check by hand where there is one. Each supported
+entry was verified live with a registered and a random name, and `tests/fixtures/whois/` keeps
+the real replies so a wrong pattern (which would mean false "available" results) fails the
+tests. A weekly CI job re-checks a rotating sample against the live registries.
 
-The tool is TLD-agnostic: see [Supported TLDs](tlds.md), or add a new source by implementing the `RegistrarClient` interface and registering it in `adapters/registrar_catalog.py`.
+The package also ships snapshots, so results are the same online and offline:
 
-## Development
+- the IANA RDAP bootstrap;
+- IANA's list of every TLD (`data/iana_tlds.txt`, with its `# Version` line);
+- a curated list of common registrable second-level suffixes, Latin America first
+  (`data/second_level.json`, checked against the [Public Suffix List](https://publicsuffix.org/)).
+  `adapters/iana_tlds.IanaTldList` answers "is this a public suffix?" and "which suffixes does
+  this name end with?" (`plato` -> `to`, `fotocomar` -> `com.ar`, `ar`).
 
-```bash
-pip install -e ".[dev]"
-pre-commit install              # enable git hooks
-```
+Refresh them by replacing the files.
 
-```bash
-pytest                          # unit tests (hermetic, no network)
-pytest -m integration           # live registry tests (network)
-ruff check src tests            # linting
-ruff format --check src tests   # formatting
-mypy                            # strict type checking
-pre-commit run --all-files      # exactly what CI runs for lint + types
-```
+## Design decisions
 
-The ruff and mypy revs in `.pre-commit-config.yaml` are the source of truth. The `dev` extra pins matching ranges, so update both together.
+- **One request in flight per registry host.** Parallelism only goes across hosts. That is
+  what registries ask of clients, and it is why async HTTP (`httpx.AsyncClient`) was
+  dropped: each host already gets one request at a time over a kept-alive connection, so
+  async would change the thread count, not the speed.
+- **The registry decides, DNS only advises.** A name with no nameservers can still be
+  registered, so DNS never makes a name available; it only flags a registry answer that
+  looks wrong.
+- **Errors are never cached**, so a re-run checks exactly the names that failed.
 
-CI (GitHub Actions) does the following:
+## Roadmap
 
-- runs pre-commit;
-- runs the unit tests on Python 3.10 to 3.14, with a 95% coverage floor;
-- builds the wheel and smoke-tests it in a fresh venv.
-
-A separate weekly workflow runs the live `integration` tests against real registries. It is non-blocking and skips the `.it` case, because whois.nic.it throttles hard. See [CHANGELOG.md](https://github.com/PabloAlaniz/find-amazing-domains/blob/main/CHANGELOG.md) for release notes.
+Planned: re-verify the registries that did not answer during verification (`.pt`, `.uy`)
+and the `.my` RDAP service. Ideas and requests are tracked in
+[GitHub issues](https://github.com/PabloAlaniz/find-amazing-domains/issues). What has
+shipped is in the [changelog](changelog.md).

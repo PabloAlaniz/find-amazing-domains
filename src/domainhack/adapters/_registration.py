@@ -11,12 +11,13 @@ from __future__ import annotations
 
 import re
 from collections.abc import Iterable
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta, timezone
 
 # ISO 8601 / RFC 3339 date-times as registries write them:
 # "2026-11-30T07:38:29.000Z", "2027-09-30T01:00:00Z", "2027-01-05 10:00:00+01:00",
 # "2027-01-05". A missing offset is read as UTC. (datetime.fromisoformat
-# cannot parse "Z" or arbitrary fractions on Python 3.10.)
+# rejects forms registries do send: an hour-only "+01" offset, a space
+# before the offset, a lowercase "t".)
 _ISO_DATETIME = re.compile(
     r"(\d{4})-(\d{2})-(\d{2})"
     r"(?:[Tt ](\d{2}):(\d{2})(?::(\d{2})(?:[.,]\d+)?)?)?"
@@ -52,14 +53,14 @@ def parse_datetime_utc(value: object) -> datetime | None:
             int(second or 0),
             tzinfo=_parse_offset(offset),
         )
-        return parsed.astimezone(timezone.utc)
+        return parsed.astimezone(UTC)
     except (ValueError, OverflowError):
         return None
 
 
 def _parse_offset(offset: str | None) -> timezone:
     if offset is None or offset in ("Z", "z"):
-        return timezone.utc
+        return UTC
     sign = -1 if offset[0] == "-" else 1
     digits = offset[1:].replace(":", "")
     minutes = int(digits[:2]) * 60 + int(digits[2:4] or 0)
@@ -70,7 +71,7 @@ def format_utc(value: datetime | None) -> str:
     """ISO 8601 in UTC with a ``Z`` suffix (``2026-11-30T07:38:29Z``), or ``""``."""
     if value is None:
         return ""
-    utc = value.astimezone(timezone.utc).replace(tzinfo=None)
+    utc = value.astimezone(UTC).replace(tzinfo=None)
     return utc.isoformat(timespec="seconds") + "Z"
 
 

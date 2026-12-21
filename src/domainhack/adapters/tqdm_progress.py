@@ -1,5 +1,5 @@
 import sys
-from typing import Any, TextIO
+from typing import Any, TextIO, override
 
 from tqdm import tqdm
 
@@ -65,6 +65,7 @@ class TqdmProgressReporter(ProgressReporter):
         self.available = 0
         self.errors = 0
 
+    @override
     def start(self, total: int | None) -> None:
         self.available = 0
         self.errors = 0
@@ -81,6 +82,7 @@ class TqdmProgressReporter(ProgressReporter):
             self._saved_stdout = sys.stdout
             sys.stdout = _TqdmLineWriter(sys.stdout)
 
+    @override
     def advance(self, result: DomainCheckResult) -> None:
         if result.availability is Availability.AVAILABLE:
             self.available += 1
@@ -91,6 +93,7 @@ class TqdmProgressReporter(ProgressReporter):
         self._bar.set_postfix(available=self.available, errors=self.errors, refresh=False)
         self._bar.update(1)
 
+    @override
     def close(self) -> None:
         if self._saved_stdout is not None:
             sys.stdout.flush()

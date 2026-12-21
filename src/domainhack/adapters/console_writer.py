@@ -1,4 +1,5 @@
 import sys
+from typing import override
 
 from domainhack.adapters._stderr import write_stderr
 from domainhack.domain.entities import Availability, DomainCheckResult, DomainHack
@@ -30,6 +31,7 @@ class ConsoleResultWriter(ResultWriter):
         self._show_errors = show_errors
         self._show_dropping = show_dropping
 
+    @override
     def write_result(self, result: DomainCheckResult) -> None:
         match result.availability:
             case Availability.AVAILABLE:
@@ -50,6 +52,7 @@ class ConsoleResultWriter(ResultWriter):
                 if self._show_errors:
                     write_stderr(f"  ERROR:     {_name(result.domain)} -- {result.error_message}")
 
+    @override
     def flush(self) -> None:
         sys.stdout.flush()
 

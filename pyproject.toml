@@ -113,6 +113,8 @@ packages = ["domainhack"]
 strict = true
 warn_return_any = true
 warn_unused_configs = true
+# Every method that overrides a base-class one must say so with @override.
+enable_error_code = ["explicit-override"]
 
 [tool.coverage.run]
 source = ["domainhack"]

@@ -9,8 +9,9 @@ import sqlite3
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
+from typing import override
 
 from domainhack.adapters._registration import (
     normalize_name,
@@ -251,6 +252,7 @@ class CachedRegistrarClient(RegistrarClient, ResultCache):
             self._pending = 0
             self._last_commit = now
 
+    @override
     def lookup(self, domain: DomainHack) -> DomainCheckResult | None:
         """A fresh cached result for ``domain``, or None (also when the cache failed)."""
         if self._disabled:
@@ -261,6 +263,7 @@ class CachedRegistrarClient(RegistrarClient, ResultCache):
             self._disable(exc)
             return None
 
+    @override
     def store(self, result: DomainCheckResult) -> None:
         """Save an AVAILABLE/TAKEN ``result``; anything else is ignored."""
         if result.availability not in _CACHEABLE or self._disabled:
@@ -270,6 +273,7 @@ class CachedRegistrarClient(RegistrarClient, ResultCache):
         except (sqlite3.Error, OSError) as exc:
             self._disable(exc)
 
+    @override
     def check_availability(self, domain: DomainHack) -> DomainCheckResult:
         cached = self.lookup(domain)
         if cached is not None:
@@ -278,6 +282,7 @@ class CachedRegistrarClient(RegistrarClient, ResultCache):
         self.store(result)
         return result
 
+    @override
     def close(self) -> None:
         try:
             self._close_db(commit=True)
@@ -335,6 +340,6 @@ def _load_timestamp(value: object) -> datetime | None:
     if not isinstance(value, (int, float)):
         return None
     try:
-        return datetime.fromtimestamp(value, tz=timezone.utc)
+        return datetime.fromtimestamp(value, tz=UTC)
     except (OverflowError, OSError, ValueError):
         return None

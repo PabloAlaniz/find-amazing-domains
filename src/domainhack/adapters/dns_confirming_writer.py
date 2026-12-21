@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from collections import deque
 from concurrent.futures import Future, ThreadPoolExecutor
+from typing import override
 
 from domainhack.domain.entities import DomainCheckResult
 from domainhack.ports.result_writer import ResultWriter
@@ -34,6 +35,7 @@ class DnsConfirmingWriter(ResultWriter):
         self._pending: deque[tuple[DomainCheckResult, Future[DomainCheckResult] | None]] = deque()
         self.conflicts = 0
 
+    @override
     def write_result(self, result: DomainCheckResult) -> None:
         future = (
             self._pool.submit(self._confirm.confirm, result)
@@ -43,6 +45,7 @@ class DnsConfirmingWriter(ResultWriter):
         self._pending.append((result, future))
         self._emit_ready()
 
+    @override
     def flush(self) -> None:
         try:
             while self._pending:

@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 
 import anyio
@@ -171,7 +171,7 @@ class TestFindDomainForName:
             _call(server, "find_domain_for_name", name="sumanda", tlds="com")
 
     def test_taken_details_are_included(self) -> None:
-        expires = datetime(2026, 11, 12, tzinfo=timezone.utc)
+        expires = datetime(2026, 11, 12, tzinfo=UTC)
         answer = Answer(
             Availability.TAKEN,
             statuses=("pending delete",),

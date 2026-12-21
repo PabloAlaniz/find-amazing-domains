@@ -1,5 +1,5 @@
 import json
-from typing import Any
+from typing import Any, override
 
 from domainhack.adapters._registration import format_utc
 from domainhack.adapters._text_sink import TextSink, TextTarget
@@ -28,10 +28,12 @@ class JsonResultWriter(ResultWriter):
     def __init__(self, target: TextTarget) -> None:
         self._sink = TextSink(target)
 
+    @override
     def write_result(self, result: DomainCheckResult) -> None:
         self._sink.stream.write(json.dumps(result_record(result), ensure_ascii=False) + "\n")
         self._sink.stream.flush()
 
+    @override
     def flush(self) -> None:
         self._sink.close()
 

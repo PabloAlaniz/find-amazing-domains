@@ -17,6 +17,7 @@ from __future__ import annotations
 import re
 from collections.abc import Callable
 from dataclasses import dataclass
+from typing import override
 
 import httpx
 
@@ -86,6 +87,7 @@ class HttpHandleChecker(HandleChecker):
         )
         return response.status_code
 
+    @override
     def check(self, name: str) -> list[HandleResult]:
         handle = name.strip().lower()
         return [self._check_one(service, handle) for service in SERVICES]

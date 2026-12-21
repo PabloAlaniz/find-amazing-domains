@@ -1,7 +1,7 @@
 """The ``_for-sale`` DNS record: parsing, lookup and where it shows up."""
 
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import dns.exception
 import dns.resolver
@@ -103,7 +103,7 @@ def _taken(for_sale: str, parked: str = "") -> DomainCheckResult:
     return DomainCheckResult(
         DomainHack.from_sld("sumanda", TLD("com")),
         Availability.TAKEN,
-        expires_at=datetime(2026, 11, 12, tzinfo=timezone.utc),
+        expires_at=datetime(2026, 11, 12, tzinfo=UTC),
         parked_hint=parked,
         dns=DnsEvidence(nameservers=("ns1.example.net",), for_sale=for_sale),
     )

@@ -8,7 +8,7 @@ import time
 from collections.abc import Callable
 from datetime import datetime
 from email.utils import parsedate_to_datetime
-from typing import Any
+from typing import Any, override
 from urllib.parse import quote
 
 import httpx
@@ -134,6 +134,7 @@ class RdapRegistrarClient(RegistrarClient):
         """The underlying HTTP client: the injected one, or the one this instance owns."""
         return self._client
 
+    @override
     def check_availability(self, domain: DomainHack) -> DomainCheckResult:
         admission = self._breaker.admit(self._host)
         if admission is Admission.DENIED:
@@ -243,6 +244,7 @@ class RdapRegistrarClient(RegistrarClient):
             return _taken(domain, title, body)
         return _error(domain, "RDAP 200 response is not a domain object", status)
 
+    @override
     def close(self) -> None:
         if self._owns_client:
             self._client.close()

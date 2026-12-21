@@ -1,9 +1,9 @@
 from __future__ import annotations
 
 from pathlib import Path
-from typing import TextIO, TypeAlias
+from typing import TextIO
 
-TextTarget: TypeAlias = str | Path | TextIO
+type TextTarget = str | Path | TextIO
 
 
 class TextSink:

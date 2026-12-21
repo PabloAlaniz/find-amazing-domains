@@ -8,7 +8,7 @@ first alphabetically.
 from __future__ import annotations
 
 from collections.abc import Callable, Iterable, Iterator, Mapping, Sequence
-from enum import Enum
+from enum import StrEnum
 
 from domainhack.domain.entities import TLD, DomainHack
 
@@ -17,7 +17,7 @@ Scorer = Callable[[DomainHack], ScoreKey]
 """Maps a candidate to a sort key; lower sorts first (checked earlier)."""
 
 
-class CandidateOrder(str, Enum):
+class CandidateOrder(StrEnum):
     SCORE = "score"  # best candidates first, by ``Scorer``
     FREQUENCY = "frequency"  # most common words first, by ``frequency_score``
     ALPHA = "alpha"  # alphabetical by domain name

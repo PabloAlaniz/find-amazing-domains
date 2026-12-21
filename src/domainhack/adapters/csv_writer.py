@@ -1,4 +1,5 @@
 import csv
+from typing import override
 
 from domainhack.adapters._registration import format_utc
 from domainhack.adapters._text_sink import TextSink, TextTarget
@@ -55,6 +56,7 @@ class CsvResultWriter(ResultWriter):
         self._writer.writerow(CSV_FIELDS)
         self._sink.stream.flush()
 
+    @override
     def write_result(self, result: DomainCheckResult) -> None:
         domain = result.domain
         self._writer.writerow(
@@ -79,5 +81,6 @@ class CsvResultWriter(ResultWriter):
         )
         self._sink.stream.flush()
 
+    @override
     def flush(self) -> None:
         self._sink.close()

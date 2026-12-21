@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import threading
 from collections.abc import Callable
+from typing import override
 
 from domainhack.adapters.registry_sources import unsupported_message
 from domainhack.domain.entities import TLD, Availability, DomainCheckResult, DomainHack
@@ -42,6 +43,7 @@ class RegistrarRouter(RegistrarClient):
         """True if some registrar client can check domains under ``tld``."""
         return self.client_for(tld) is not None
 
+    @override
     def check_availability(self, domain: DomainHack) -> DomainCheckResult:
         client = self.client_for(domain.tld)
         if client is None:
@@ -52,6 +54,7 @@ class RegistrarRouter(RegistrarClient):
             )
         return client.check_availability(domain)
 
+    @override
     def close(self) -> None:
         """Close every client created so far; re-raise the first failure, if any."""
         with self._lock:

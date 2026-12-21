@@ -1,7 +1,7 @@
 import itertools
 import string
 from collections.abc import Iterator, Sequence
-from typing import Protocol
+from typing import Protocol, override
 
 from domainhack.domain.entities import TLD, DomainHack, InvalidLabelError
 from domainhack.domain.label_rules import DNS_MAX_LABEL_LENGTH, label_rule_for
@@ -37,6 +37,7 @@ class RangeWordSource(WordSource):
         self._max_length = max_length
         self._end_at = end_at
 
+    @override
     def words(self) -> Iterator[str]:
         for length in range(1, self._max_length + 1):
             for combo in itertools.product(_ALPHABET, repeat=length):

@@ -3,7 +3,7 @@
 import csv
 import io
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 import pytest
 
@@ -15,7 +15,7 @@ from domainhack.domain.entities import Availability, DomainCheckResult
 from domainhack.usecases.check_domains import CheckDomainsUseCase
 from tests.fakes import Answer, CollectingWriter, FakeCatalog, ScriptedRegistrar, hack
 
-EXPIRES = datetime(2026, 11, 2, 8, 30, tzinfo=timezone.utc)
+EXPIRES = datetime(2026, 11, 2, 8, 30, tzinfo=UTC)
 
 
 def _taken(sld: str = "pla", statuses: tuple[str, ...] = (), expires: datetime | None = None):

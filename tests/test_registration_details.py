@@ -1,7 +1,7 @@
 """Registration details (statuses, expiration) from RDAP and WHOIS replies."""
 
 import json
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -42,7 +42,7 @@ def _fixture(name: str) -> dict[str, Any]:
 
 
 def _utc(*args: int) -> datetime:
-    return datetime(*args, tzinfo=timezone.utc)  # type: ignore[misc]
+    return datetime(*args, tzinfo=UTC)  # type: ignore[misc]
 
 
 def _rdap_check(body: object, domain: DomainHack) -> DomainCheckResult:

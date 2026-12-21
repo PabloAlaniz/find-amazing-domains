@@ -9,6 +9,7 @@ registration details); then the zone, which can only say "taken".
 from __future__ import annotations
 
 from collections.abc import Mapping
+from typing import override
 
 from domainhack.adapters.zone_snapshot import ZoneSnapshot
 from domainhack.domain.entities import Availability, DomainCheckResult, DomainHack
@@ -28,6 +29,7 @@ class ZoneAwareCache(ResultCache):
         self._zones = dict(zones)
         self.zone_hits = 0
 
+    @override
     def lookup(self, domain: DomainHack) -> DomainCheckResult | None:
         if self._inner is not None:
             cached = self._inner.lookup(domain)
@@ -39,6 +41,7 @@ class ZoneAwareCache(ResultCache):
             return DomainCheckResult(domain, Availability.TAKEN, raw_title=ZONE_SOURCE)
         return None
 
+    @override
     def store(self, result: DomainCheckResult) -> None:
         if self._inner is not None:
             self._inner.store(result)

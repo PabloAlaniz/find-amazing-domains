@@ -1,7 +1,7 @@
 """Split cache TTLs, stored registration details, schema migration and batched commits."""
 
 import sqlite3
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import pytest
@@ -22,7 +22,7 @@ NOW = 1_800_000_000.0  # 2027-01-15T08:00:00Z
 
 
 def _at(seconds: float) -> datetime:
-    return datetime.fromtimestamp(seconds, tz=timezone.utc)
+    return datetime.fromtimestamp(seconds, tz=UTC)
 
 
 @pytest.fixture
@@ -130,7 +130,7 @@ class TestTtlWithFakeClock:
 
 class TestStoredDetails:
     def test_round_trip(self, db_path: Path) -> None:
-        expires = datetime(2027, 3, 1, 12, 30, 15, tzinfo=timezone.utc)
+        expires = datetime(2027, 3, 1, 12, 30, 15, tzinfo=UTC)
         answer = Answer(statuses=("client hold", "redemption period"), expires_at=expires)
         clock = FakeClock(NOW)
         with CachedRegistrarClient(

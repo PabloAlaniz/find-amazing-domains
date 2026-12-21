@@ -20,6 +20,7 @@ import sys
 from collections.abc import Callable, Iterable, Sequence
 from dataclasses import dataclass
 from pathlib import Path
+from typing import override
 
 from domainhack.adapters.brand_data import DEFAULT_PRESET, load_hack_words, load_tld_presets
 from domainhack.adapters.brand_report_render import RENDERERS
@@ -99,6 +100,7 @@ class ResultCollector(ResultWriter):
     def __init__(self) -> None:
         self.results: list[DomainCheckResult] = []
 
+    @override
     def write_result(self, result: DomainCheckResult) -> None:
         self.results.append(result)
 

@@ -20,6 +20,7 @@ import itertools
 import math
 import string
 from collections.abc import Iterator
+from typing import override
 
 from domainhack.domain.label_rules import DNS_MAX_LABEL_LENGTH
 from domainhack.ports.word_source import WordSource
@@ -75,6 +76,7 @@ class PatternWordSource(WordSource):
         self.pattern = pattern
         self._positions = parse_pattern(pattern)
 
+    @override
     def words(self) -> Iterator[str]:
         for combo in itertools.product(*self._positions):
             yield "".join(combo)

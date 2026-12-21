@@ -30,4 +30,3 @@ The changes it reports: a name became available, started dropping (redemption or
 
 - The watchlist is a JSON file: `$XDG_DATA_HOME/domainhack/watchlist.json` (`~/.local/share/domainhack/watchlist.json`), or `$DOMAINHACK_WATCHLIST`, or `--watchlist FILE` to keep several.
 - `watch add` refuses names under a TLD that cannot be checked, and says why.
-

@@ -83,4 +83,3 @@ From then on `check`, `name` and the MCP tools report every name in the snapshot
 - `import` reads `dig AXFR` output or any master-format zone file, gzip or not, and keeps the names exactly one label below the TLD that have NS records. A plain list of names, one per line, works too.
 - Where to get zone files: SWITCH publishes `.ch` and `.li` and Internetstiftelsen `.se` and `.nu`, both by zone transfer, and ICANN's [Centralized Zone Data Service](https://czds.icann.org/) gives access to the generic TLDs on request. Follow each registry's own instructions and terms.
 - Snapshots live in `$XDG_DATA_HOME/domainhack/zones` (`~/.local/share/domainhack/zones`), or `$DOMAINHACK_ZONES`, or `--zone-dir`. Lookups are a binary search over the file, so a zone of millions of names costs no memory at check time.
-

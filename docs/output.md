@@ -49,4 +49,3 @@ Only results go to stdout; warnings, errors and the final summary go to stderr, 
 | 2 | Usage error |
 | 3 | `watch run --exit-code`: something changed since the last run |
 | 130 | Interrupted (Ctrl-C) |
-

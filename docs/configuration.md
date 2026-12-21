@@ -29,4 +29,3 @@ domainhack uses the first of these that applies: `--config FILE`, the `DOMAINHAC
 - `frequency_list` only says where the lists are; the order is still `score` until you pass `--order frequency`.
 - Relative paths are relative to the file, and `~` is your home directory.
 - An unknown table or key, or a value of the wrong type, is an error (exit status 2) that names the file and the key, so a typo never silently does nothing.
-

@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-22",
+  "report": "2026-W52.md",
+  "checked": 1923,
+  "available": 414,
+  "dropping": 6,
+  "compared_with": "2026-12-15",
+  "new_available": 3,
+  "registered": 1,
+  "new_available_names": [
+   "sena.do",
+   "streng.th",
+   "localid.ad"
+  ],
+  "dropping_names": [
+   "cas.as",
+   "mit.ad",
+   "iguald.ad",
+   "reform.as",
+   "ejercic.io",
+   "documen.to"
+  ]
+ },
+ {
   "date": "2026-12-15",
   "report": "2026-W51.md",
   "checked": 1923,

@@ -1,28 +1,92 @@
-# Domain hacks: week 52 of 2026
+# Domain hacks: week 53 of 2026
 
-Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Spanish words, across 172 TLDs, asked directly at the registries. **414 available**, 1,366 taken (6 of them in redemption or pending delete, so they may be free soon), 0 reported available but delegated in DNS, 143 errors.
+Checked on 2026-12-29: 1,923 domain hacks spelled by 5,086 common English and Spanish words, across 172 TLDs, asked directly at the registries. **462 available**, 1,379 taken (5 of them in redemption or pending delete, so they may be free soon), 18 reported available but delegated in DNS, 64 errors.
 
 "Available" means the registry reported no registration when asked. Premium and reserved names can still show as available, and a registrar may price them differently: confirm there before buying. Several country-code registries accept registrations only from local residents or companies; a TLD where almost every name shows as available is usually one of them.
 
-## Changes since 2026-12-15
+## Changes since 2026-12-22
 
-3 newly available, 1 registered by someone, 0 newly dropping.
+67 newly available, 1 registered by someone, 0 newly dropping.
 
-### Newly available (3)
+### Newly available (67)
 
 | Domain | Word |
 |---|---|
-| sena.do | senado |
-| streng.th | strength |
-| localid.ad | localidad |
+| be.ar | bear |
+| de.ar | dear |
+| lo.ad | load |
+| ne.ar | near |
+| pa.ir | pair |
+| re.ad | read |
+| st.ar | star |
+| us.ar | usar |
+| ye.ar | year |
+| bri.ng | bring |
+| dej.ar | dejar |
+| ech.ar | echar |
+| lug.ar | lugar |
+| mat.ar | matar |
+| pes.ar | pesar |
+| swe.ar | swear |
+| vot.ar | votar |
+| acab.ar | acabar |
+| evit.ar | evitar |
+| form.ar | formar |
+| llor.ar | llorar |
+| salv.ar | salvar |
+| segu.ir | seguir |
+| acept.ar | aceptar |
+| amazi.ng | amazing |
+| compr.ar | comprar |
+| cumpl.ir | cumplir |
+| gener.ar | generar |
+| growi.ng | growing |
+| olvid.ar | olvidar |
+| recib.ir | recibir |
+| reduc.ir | reducir |
+| alcanz.ar | alcanzar |
+| asegur.ar | asegurar |
+| aument.ar | aumentar |
+| elimin.ar | eliminar |
+| existi.ng | existing |
+| intent.ar | intentar |
+| offeri.ng | offering |
+| produc.ir | producir |
+| regres.ar | regresar |
+| termin.ar | terminar |
+| utiliz.ar | utilizar |
+| accordi.ng | according |
+| consegu.ir | conseguir |
+| demostr.ar | demostrar |
+| dependi.ng | depending |
+| present.ar | presentar |
+| propied.ad | propiedad |
+| providi.ng | providing |
+| regardi.ng | regarding |
+| remaini.ng | remaining |
+| actualid.ad | actualidad |
+| consider.ar | considerar |
+| determin.ar | determinar |
+| enfermed.ad | enfermedad |
+| increasi.ng | increasing |
+| particul.ar | particular |
+| performi.ng | performing |
+| consideri.ng | considering |
+| engineeri.ng | engineering |
+| oportunid.ad | oportunidad |
+| posibilid.ad | posibilidad |
+| universid.ad | universidad |
+| personalid.ad | personalidad |
+| manufacturi.ng | manufacturing |
+| responsabilid.ad | responsabilidad |
 
 ### Registered since then (1)
 
 | Domain | Word |
 |---|---|
-| intercamb.io | intercambio |
+| mensa.je | mensaje |
 
-## Available now (414)
+## Available now (462)
 
 | Domain | Word |
 |---|---|
@@ -49,12 +113,14 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | w.in | win |
 | ab.re | abre |
 | ai.re | aire |
+| be.ar | bear |
 | bo.th | both |
 | ca.me | came |
 | ca.re | care |
 | co.mo | como |
 | co.re | core |
 | de.ad | dead |
+| de.ar | dear |
 | di.ga | diga |
 | dr.ug | drug |
 | ed.ad | edad |
@@ -75,39 +141,49 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | le.ad | lead |
 | li.ga | liga |
 | li.ve | live |
+| lo.ad | load |
 | lo.ve | love |
 | ma.in | main |
 | mo.re | more |
 | mo.ve | move |
+| ne.ar | near |
 | pa.ga | paga |
 | pa.in | pain |
+| pa.ir | pair |
 | pu.re | pure |
 | ra.in | rain |
 | ra.re | rare |
+| re.ad | read |
 | ro.ad | road |
 | sa.ve | save |
 | si.ga | siga |
 | si.gn | sign |
 | sk.in | skin |
+| st.ar | star |
 | su.re | sure |
 | to.mo | tomo |
 | tu.ve | tuve |
+| us.ar | usar |
 | vi.ve | vive |
 | wa.ve | wave |
 | we.re | were |
+| ye.ar | year |
 | abo.ve | above |
 | agu.as | aguas |
 | bir.th | birth |
 | bol.sa | bolsa |
 | bre.ve | breve |
+| bri.ng | bring |
 | cal.ls | calls |
 | car.ga | carga |
 | cau.sa | causa |
 | cla.ve | clave |
 | dea.th | death |
+| dej.ar | dejar |
 | dep.th | depth |
 | dri.ve | drive |
 | ear.th | earth |
+| ech.ar | echar |
 | est.as | estas |
 | fai.th | faith |
 | fal.ls | falls |
@@ -120,6 +196,8 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | lea.ve | leave |
 | lle.ga | llega |
 | luc.ky | lucky |
+| lug.ar | lugar |
+| mat.ar | matar |
 | mis.mo | mismo |
 | mon.th | month |
 | mou.th | mouth |
@@ -127,6 +205,7 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | nor.th | north |
 | nue.ve | nueve |
 | otr.as | otras |
+| pes.ar | pesar |
 | pon.ga | ponga |
 | pro.ve | prove |
 | pue.do | puedo |
@@ -138,16 +217,19 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | smi.th | smith |
 | sou.th | south |
 | ste.ve | steve |
+| swe.ar | swear |
 | tee.th | teeth |
 | ten.ga | tenga |
 | tod.as | todas |
 | tou.gh | tough |
 | tru.th | truth |
 | vay.as | vayas |
+| vot.ar | votar |
 | wal.ls | walls |
 | wor.th | worth |
 | you.th | youth |
 | zon.as | zonas |
+| acab.ar | acabar |
 | acti.ve | active |
 | afir.ma | afirma |
 | agos.to | agosto |
@@ -163,6 +245,8 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | espo.sa | esposa |
 | espo.so | esposo |
 | estu.ve | estuve |
+| evit.ar | evitar |
+| form.ar | formar |
 | four.th | fourth |
 | grow.th | growth |
 | habi.do | habido |
@@ -174,6 +258,7 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | leng.th | length |
 | leng.ua | lengua |
 | letr.as | letras |
+| llor.ar | llorar |
 | mari.do | marido |
 | mism.as | mismas |
 | naci.do | nacido |
@@ -188,7 +273,9 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | regl.as | reglas |
 | remo.ve | remove |
 | salu.do | saludo |
+| salv.ar | salvar |
 | sang.re | sangre |
+| segu.ir | seguir |
 | sena.do | senado |
 | sien.do | siendo |
 | suje.to | sujeto |
@@ -208,10 +295,11 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | vien.do | viendo |
 | vuel.to | vuelto |
 | vuel.ve | vuelve |
+| acept.ar | aceptar |
 | achie.ve | achieve |
 | acuer.do | acuerdo |
 | algun.as | algunas |
-| amist.ad | amistad |
+| amazi.ng | amazing |
 | antig.ua | antigua |
 | aquel.la | aquella |
 | aumen.to | aumento |
@@ -219,16 +307,17 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | belie.ve | believe |
 | broug.ht | brought |
 | ciert.as | ciertas |
+| compr.ar | comprar |
 | compr.as | compras |
 | consu.mo | consumo |
 | cuant.as | cuantas |
 | cuent.as | cuentas |
+| cumpl.ir | cumplir |
 | decre.to | decreto |
 | defen.sa | defensa |
 | dejan.do | dejando |
 | deser.ve | deserve |
 | empre.sa | empresa |
-| entid.ad | entidad |
 | entre.ga | entrega |
 | espec.ie | especie |
 | estan.do | estando |
@@ -238,6 +327,8 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | forei.gn | foreign |
 | fraca.so | fracaso |
 | fuerz.as | fuerzas |
+| gener.ar | generar |
+| growi.ng | growing |
 | hacer.se | hacerse |
 | heavi.ly | heavily |
 | hermo.sa | hermosa |
@@ -254,9 +345,8 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | maner.as | maneras |
 | massi.ve | massive |
 | medid.as | medidas |
-| mensa.je | mensaje |
-| navid.ad | navidad |
 | ningu.no | ninguno |
+| olvid.ar | olvidar |
 | pasan.do | pasando |
 | pensa.do | pensado |
 | piedr.as | piedras |
@@ -269,6 +359,8 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | queda.do | quedado |
 | quier.as | quieras |
 | recei.ve | receive |
+| recib.ir | recibir |
+| reduc.ir | reducir |
 | refie.re | refiere |
 | regre.so | regreso |
 | reser.ve | reserve |
@@ -285,13 +377,15 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | trata.do | tratado |
 | turis.mo | turismo |
 | visit.as | visitas |
+| alcanz.ar | alcanzar |
 | althou.gh | although |
 | aquell.as | aquellas |
+| asegur.ar | asegurar |
 | asimis.mo | asimismo |
+| aument.ar | aumentar |
 | buscan.do | buscando |
 | cambia.do | cambiado |
 | campai.gn | campaign |
-| cantid.ad | cantidad |
 | carrer.as | carreras |
 | concur.so | concurso |
 | congre.so | congreso |
@@ -301,16 +395,16 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | decidi.do | decidido |
 | dedica.do | dedicado |
 | dicien.do | diciendo |
-| dignid.ad | dignidad |
 | diputa.do | diputado |
 | dirigi.do | dirigido |
 | discur.so | discurso |
 | distin.to | distinto |
 | distri.to | distrito |
 | divers.as | diversas |
+| elimin.ar | eliminar |
 | empres.as | empresas |
 | escuel.as | escuelas |
-| facult.ad | facultad |
+| existi.ng | existing |
 | famili.as | familias |
 | france.sa | francesa |
 | gobier.no | gobierno |
@@ -318,6 +412,7 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | homena.je | homenaje |
 | inclui.do | incluido |
 | infier.no | infierno |
+| intent.ar | intentar |
 | intere.sa | interesa |
 | lengua.je | lenguaje |
 | llamad.as | llamadas |
@@ -326,6 +421,7 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | negati.ve | negative |
 | nuestr.as | nuestras |
 | ocurri.do | ocurrido |
+| offeri.ng | offering |
 | oficin.as | oficinas |
 | pantal.la | pantalla |
 | pareci.do | parecido |
@@ -336,32 +432,31 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | primer.as | primeras |
 | prince.sa | princesa |
 | proble.ma | problema |
+| produc.ir | producir |
 | profun.do | profundo |
 | progre.so | progreso |
 | quedar.se | quedarse |
-| realid.ad | realidad |
 | recibi.do | recibido |
+| regres.ar | regresar |
 | requie.re | requiere |
 | respec.to | respecto |
 | sistem.as | sistemas |
-| socied.ad | sociedad |
 | soldie.rs | soldiers |
 | sorpre.sa | sorpresa |
 | straig.ht | straight |
-| streng.th | strength |
 | supues.to | supuesto |
 | tenien.do | teniendo |
+| termin.ar | terminar |
 | tratan.do | tratando |
-| varied.ad | variedad |
-| volunt.ad | voluntad |
-| activid.ad | actividad |
+| utiliz.ar | utilizar |
+| accordi.ng | according |
 | asesina.to | asesinato |
-| autorid.ad | autoridad |
-| capacid.ad | capacidad |
 | ciudada.no | ciudadano |
-| comunid.ad | comunidad |
+| consegu.ir | conseguir |
 | conteni.do | contenido |
 | costumb.re | costumbre |
+| demostr.ar | demostrar |
+| dependi.ng | depending |
 | dispues.to | dispuesto |
 | distint.as | distintas |
 | effecti.ve | effective |
@@ -372,10 +467,7 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | exclusi.ve | exclusive |
 | executi.ve | executive |
 | expensi.ve | expensive |
-| felicid.ad | felicidad |
 | histori.as | historias |
-| humanid.ad | humanidad |
-| localid.ad | localidad |
 | materia.ls | materials |
 | necesar.io | necesario |
 | necesit.as | necesitas |
@@ -385,13 +477,19 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | persona.je | personaje |
 | pregunt.as | preguntas |
 | prepara.do | preparado |
+| present.ar | presentar |
 | problem.as | problemas |
+| propied.ad | propiedad |
+| providi.ng | providing |
 | publica.do | publicado |
 | realiza.do | realizado |
+| regardi.ng | regarding |
 | religio.sa | religiosa |
+| remaini.ng | remaining |
 | siguien.do | siguiendo |
 | utiliza.do | utilizado |
 | viviend.as | viviendas |
+| actualid.ad | actualidad |
 | aeropuer.to | aeropuerto |
 | attracti.ve | attractive |
 | castella.no | castellano |
@@ -399,10 +497,16 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | complica.do | complicado |
 | compromi.so | compromiso |
 | consegui.do | conseguido |
+| consider.ar | considerar |
 | converti.do | convertido |
+| determin.ar | determinar |
+| enfermed.ad | enfermedad |
 | incluyen.do | incluyendo |
+| increasi.ng | increasing |
 | intentan.do | intentando |
 | nacimien.to | nacimiento |
+| particul.ar | particular |
+| performi.ng | performing |
 | porcenta.je | porcentaje |
 | presenta.do | presentado |
 | propuest.as | propuestas |
@@ -414,24 +518,31 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | alternati.ve | alternative |
 | competiti.ve | competitive |
 | considera.do | considerado |
+| consideri.ng | considering |
 | convertir.se | convertirse |
 | diferenci.as | diferencias |
+| engineeri.ng | engineering |
 | estableci.do | establecido |
 | individua.ls | individuals |
 | lanzamien.to | lanzamiento |
+| oportunid.ad | oportunidad |
 | pensamien.to | pensamiento |
 | periodist.as | periodistas |
+| posibilid.ad | posibilidad |
 | presupues.to | presupuesto |
 | relaciona.do | relacionado |
 | sentimien.to | sentimiento |
+| universid.ad | universidad |
 | ayuntamien.to | ayuntamiento |
 | conocimien.to | conocimiento |
 | conservati.ve | conservative |
 | consideran.do | considerando |
 | departamen.to | departamento |
 | experienci.as | experiencias |
+| personalid.ad | personalidad |
 | consecuenci.as | consecuencias |
 | entrenamien.to | entrenamiento |
+| manufacturi.ng | manufacturing |
 | procedimien.to | procedimiento |
 | significant.ly | significantly |
 | circunstanci.as | circunstancias |
@@ -440,8 +551,9 @@ Checked on 2026-12-22: 1,923 domain hacks spelled by 5,086 common English and Sp
 | funcionamien.to | funcionamiento |
 | reconocimien.to | reconocimiento |
 | representati.ve | representative |
+| responsabilid.ad | responsabilidad |
 
-## Dropping soon (6)
+## Dropping soon (5)
 
 Registered names in redemption period or pending delete. The holder can still restore a name in redemption; pending delete usually frees it within five days.
 
@@ -450,13 +562,33 @@ Registered names in redemption period or pending delete. The holder can still re
 | reform.as | reformas | pending delete | 2026-08-21 |
 | cas.as | casas | pending delete | 2026-10-01 |
 | ejercic.io | ejercicio | pending delete | 2026-10-06 |
-| documen.to | documento | pending delete, redemption period | 2026-10-17 |
+| documen.to | documento | pending delete | 2026-10-17 |
 | mit.ad | mitad | pending delete, redemption period | 2026-10-28 |
-| iguald.ad | igualdad | pending delete, redemption period | 2026-10-28 |
 
-## Available at the registry, but delegated in DNS (0)
+## Available at the registry, but delegated in DNS (18)
 
-None this week.
+The registry answered "not registered" while public DNS returns nameservers. Treat these as not free until a registrar confirms.
+
+| Domain | Word | Nameservers |
+|---|---|---|
+| buyi.ng | buying | ns1.eftydns.com, ns2.eftydns.com |
+| duri.ng | during | ns1.afternic.com, ns2.afternic.com |
+| payi.ng | paying | ns1.dyna-ns.net, ns2.dyna-ns.net |
+| savi.ng | saving | alla.ns.cloudflare.com, lou.ns.cloudflare.com |
+| causi.ng | causing | ns1.dan.com, ns2.dan.com |
+| cutti.ng | cutting | ns1.afternic.com, ns2.afternic.com |
+| keepi.ng | keeping | ns1.dan.com, ns2.dan.com |
+| leavi.ng | leaving | ns1.afternic.com, ns2.afternic.com |
+| nothi.ng | nothing | ns1.dan.com, ns1.radix.ng, ns2.dan.com, ns2.radix.ng |
+| putti.ng | putting | ns1.afternic.com, ns2.afternic.com |
+| testi.ng | testing | ns1.dyna-ns.net, ns2.dyna-ns.net, ns3-e8f052f5ad1f493b93b78da738589a60.dyna-ns.org |
+| weari.ng | wearing | ns1.afternic.com, ns2.afternic.com |
+| drinki.ng | drinking | ns1.gofruits.co, ns2.gofruits.co |
+| speaki.ng | speaking | a.dnsrun.com, b.dnsrun.com, c.dnsrun.com |
+| includi.ng | including | ns1.afternic.com, ns2.afternic.com |
+| receivi.ng | receiving | ns1.afternic.com, ns2.afternic.com |
+| somethi.ng | something | ns1.nameshift.com, ns2.nameshift.com, vyuhf4.ns3.nameshift.com |
+| supporti.ng | supporting | ns1.afternic.com, ns2.afternic.com |
 
 ## By TLD
 
@@ -465,13 +597,16 @@ None this week.
 | .as | 134 | 69 | 65 | 2 | 0 |
 | .do | 134 | 69 | 65 | 0 | 0 |
 | .ve | 49 | 46 | 3 | 0 | 0 |
-| .ad | 57 | 29 | 16 | 2 | 12 |
+| .ar | 120 | 35 | 85 | 0 | 0 |
 | .to | 112 | 28 | 84 | 1 | 0 |
-| .th | 25 | 22 | 2 | 0 | 1 |
+| .ad | 57 | 22 | 16 | 1 | 19 |
+| .th | 25 | 21 | 2 | 0 | 2 |
 | .re | 74 | 19 | 55 | 0 | 0 |
 | .sa | 25 | 16 | 9 | 0 | 0 |
+| .ng | 173 | 15 | 140 | 0 | 0 |
 | .ga | 15 | 12 | 3 | 0 | 0 |
 | .so | 35 | 11 | 24 | 0 | 0 |
+| .ir | 33 | 11 | 22 | 0 | 0 |
 | .mo | 11 | 11 | 0 | 0 | 0 |
 | .in | 28 | 9 | 19 | 0 | 0 |
 | .no | 38 | 8 | 30 | 0 | 0 |
@@ -479,9 +614,8 @@ None this week.
 | .se | 62 | 6 | 56 | 0 | 0 |
 | .ls | 21 | 6 | 15 | 0 | 0 |
 | .ht | 19 | 6 | 13 | 0 | 0 |
-| .je | 8 | 5 | 3 | 0 | 0 |
-| .ir | 33 | 4 | 22 | 0 | 7 |
 | .ma | 26 | 4 | 22 | 0 | 0 |
+| .je | 8 | 4 | 4 | 0 | 0 |
 | .la | 25 | 3 | 22 | 0 | 0 |
 | .ie | 9 | 3 | 6 | 0 | 0 |
 | .gn | 4 | 3 | 1 | 0 | 0 |
@@ -497,8 +631,6 @@ None this week.
 | .ag | 2 | 1 | 1 | 0 | 0 |
 | .si | 2 | 1 | 1 | 0 | 0 |
 | .ug | 1 | 1 | 0 | 0 | 0 |
-| .ng | 173 | 0 | 141 | 0 | 32 |
-| .ar | 120 | 0 | 72 | 0 | 48 |
 | .st | 43 | 0 | 43 | 0 | 0 |
 | .de | 41 | 0 | 41 | 0 | 0 |
 | .na | 41 | 0 | 0 | 0 | 41 |
@@ -535,19 +667,16 @@ None this week.
 | .nc | 1 | 0 | 0 | 0 | 1 |
 | .tc | 1 | 0 | 1 | 0 | 0 |
 
-## Errors (143)
+## Errors (64)
 
 Lookups that did not complete (registry down, rate limit reached, circuit breaker open). They are retried next week.
 
 | TLD | Domains | Example |
 |---|---|---|
-| .ad | 12 | RDAP rate limited (429) |
-| .ar | 48 | RDAP request failed: timed out |
-| .ir | 7 | WHOIS query failed: timed out |
+| .ad | 19 | RDAP rate limited (429) |
 | .na | 41 | Unexpected RDAP status 403 |
 | .nc | 1 | WHOIS query failed: timed out |
-| .ng | 32 | RDAP request failed: The read operation timed out |
-| .th | 1 | RDAP rate limited (429) |
+| .th | 2 | RDAP rate limited (429) |
 | .uz | 1 | RDAP request failed: timed out |
 
 ## How this report is made

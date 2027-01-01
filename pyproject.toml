@@ -43,7 +43,7 @@ dev = [
     # Keep ruff/mypy in step with the revs in .pre-commit-config.yaml
     # (CI runs pre-commit, so those revs are what actually gates merges).
     "ruff>=0.16.10,<0.18.0",
-    "mypy~=2.4.0",
+    "mypy>=2.4,<2.6",
     "pre-commit>=4.0",
     "types-tqdm>=4.66",
     "mcp>=2,<3",  # the MCP server and its tests
